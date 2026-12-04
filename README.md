@@ -35,7 +35,7 @@ Mobile Sales Dataset containing:
 ---
 
 ## Project Preview
-![Dashboard Overview](images/dashboard-overview.png)
+![Dashboard Overview](Dashboard.JPG)
 
 ## Author
 Toufiq Ahmed
